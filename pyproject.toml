@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "unitree-thermal-sim"
+version = "1.0.0"
+description = "Zero-dependency Python CLI estimating joint torque load ratio, winding thermal derating, and single-battery endurance across -10C to 45C field deployments for Unitree G1, Go2, B2, and R1."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+  {name = "GUMA Robots Engineering", email = "opensource@lllrobots.com"}
+]
+keywords = ["unitree", "unitree-g1", "unitree-go2", "unitree-b2", "thermal", "torque", "robotics", "battery-endurance"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering"
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/guma-robots/unitree-joint-torque-thermal-budget-sim"
+Documentation = "https://guma-robots.github.io/unitree-joint-torque-thermal-budget-sim/"
+Issues = "https://github.com/guma-robots/unitree-joint-torque-thermal-budget-sim/issues"
+
+[project.scripts]
+unitree-thermal-sim = "unitree_thermal_budget.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

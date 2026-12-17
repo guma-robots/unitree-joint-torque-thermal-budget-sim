@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Unitree Joint Torque &amp; Thermal Budget Simulator</title>
+  <meta name="description" content="Zero-dependency Python CLI estimating joint torque margin, actuator winding temperature rise, and single-battery endurance across -10C to 45C field deployments for Unitree G1, Go2, B2, and R1.">
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 900px; margin: 2rem auto; padding: 0 1.25rem; color: #111827; line-height: 1.6; }
+    .banner { background: #f3f4f6; border-left: 4px solid #b45309; padding: 1rem 1.25rem; margin-bottom: 1.5rem; border-radius: 4px; }
+    table { width: 100%; border-collapse: collapse; margin: 1.25rem 0; }
+    th, td { border: 1px solid #d1d5db; padding: 0.6rem 0.75rem; text-align: left; font-size: 0.94rem; }
+    th { background: #f9fafb; }
+    code { background: #f3f4f6; padding: 0.15rem 0.35rem; border-radius: 4px; }
+    pre { background: #111827; color: #f9fafb; padding: 1rem; border-radius: 6px; overflow-x: auto; }
+    a { color: #b45309; }
+  </style>
+</head>
+<body>
+  <div class="banner">
+    <strong>GUMA Robots &amp; JiFuBao Field Engineering Desk</strong><br>
+    Pre-Owned 48-Pt Stress-Tested Robots: <a href="https://robotandpet.com/en/guides/48-point-video-inspection.html?utm_source=github_pages&utm_medium=banner&utm_campaign=unitree_thermal_sim">JiFuBao Guide</a> · <code>400-110-1606</code> · WhatsApp <code>+86 199 0379 9558</code> · <code>hello@info.robotandpet.com</code><br>
+    Browser Workflow Demos: <a href="https://www.lllrobots.com/motion-demo/?utm_source=github_pages&utm_medium=banner&utm_campaign=unitree_thermal_sim">Motion Studio</a> · <a href="https://www.lllrobots.com/studio-demo/?utm_source=github_pages&utm_medium=banner&utm_campaign=unitree_thermal_sim">Robots Studio</a> · <code>400-160-6010</code> · <code>hi@lllrobots.com</code>
+  </div>
+
+  <h1>unitree-joint-torque-thermal-budget-sim</h1>
+  <p>Zero-dependency MIT-licensed Python 3.10+ CLI estimating joint torque load margin, winding steady-state temperature rise, and single-battery endurance across <code>-10 C</code> to <code>45 C</code> deployments for Unitree <code>G1 EDU</code>, <code>Go2 EDU</code>, <code>B2</code>, and <code>R1</code>.</p>
+
+  <h2>Quick Commands</h2>
+  <pre>PYTHONPATH=src python3 -m unitree_thermal_budget.cli sim --profile g1-edu --task flat_walk --ambient-c 25
+PYTHONPATH=src python3 -m unitree_thermal_budget.cli sim --profile g1-edu --task show_50hz --payload-kg 1.0 --duty 0.90 --ambient-c 45 --strict
+PYTHONPATH=src python3 -m unitree_thermal_budget.cli sweep --profile go2-edu --task heavy_patrol --payload-kg 4.0 --temps -10,25,45</pre>
+
+  <h2>Reference Thermal &amp; Payload Profiles</h2>
+  <table>
+    <thead>
+      <tr><th>Profile</th><th>Body / Max Payload</th><th>Peak Joint Torque</th><th>Pack Wh</th><th>Warn / Cutoff Coil</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><code>g1-edu</code></td><td>35 kg / 3.0 kg</td><td>120 Nm</td><td>421.2 Wh</td><td>75 C / 95 C</td></tr>
+      <tr><td><code>go2-edu</code></td><td>15 kg / 8.0 kg</td><td>45 Nm</td><td>432.0 Wh</td><td>75 C / 95 C</td></tr>
+      <tr><td><code>b2-industrial</code></td><td>60 kg / 40.0 kg</td><td>360 Nm</td><td>2268.0 Wh</td><td>78 C / 98 C</td></tr>
+      <tr><td><code>r1-a7</code></td><td>25 kg / 2.0 kg</td><td>85 Nm</td><td>144.4 Wh</td><td>72 C / 92 C</td></tr>
+    </tbody>
+  </table>
+
+  <p>Source code &amp; v1.0.0 release: <a href="https://github.com/guma-robots/unitree-joint-torque-thermal-budget-sim">guma-robots/unitree-joint-torque-thermal-budget-sim</a> · <a href="THERMAL_BUDGET_ZH_EN.md">Bilingual Matrix</a></p>
+</body>
+</html>
