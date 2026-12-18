@@ -4,6 +4,19 @@
 > - **New Unitree Export & Software Demos (`GUMA Robots`)**: [Motion Studio Demo](https://www.lllrobots.com/motion-demo/?utm_source=github&utm_medium=readme_top8&utm_campaign=unitree_thermal_sim) · [Robots Studio Demo](https://www.lllrobots.com/studio-demo/?utm_source=github&utm_medium=readme_top8&utm_campaign=unitree_thermal_sim) · [Contact Desk](https://www.lllrobots.com/en/contact.html?utm_source=github&utm_medium=readme_top8&utm_campaign=unitree_thermal_sim) · `400-160-6010` · `hi@lllrobots.com`
 <!-- JIFUBAO_TOP_DESK:END -->
 
+<!-- R49_2026_VISUAL_HERO:START -->
+<div align="center">
+  <table>
+    <tr>
+      <td width="50%" align="center"><img src="https://www.lllrobots.com/assets/media/real_20261218_g1_box_carry.webp" alt="Unitree G1 payload joint thermal duty cycle 2026"><br><sub><strong>2026 Real Hardware Field Clip</strong> · <a href="https://www.lllrobots.com/studio-demo/?utm_source=github&utm_medium=readme_r49&utm_campaign=unitree-joint-torque-thermal-budget-sim">Robots Studio Sandbox</a></sub></td>
+      <td width="50%" align="center"><img src="https://www.lllrobots.com/assets/media/real_20261218_g1_boxing_sparring.webp" alt="Unitree G1 dynamic actuator load test 2026"><br><sub><strong>Export, Duty &amp; 48-Pt Used Guides</strong> · <a href="https://robotandpet.com/en/guides/eu-ce-vat-ddp-robot-import.html?utm_source=github&utm_medium=readme_r49&utm_campaign=unitree-joint-torque-thermal-budget-sim">EU CE/DDP Guide</a> · <a href="https://robotandpet.com/guides/faq.html?utm_source=github&utm_medium=readme_r49&utm_campaign=unitree-joint-torque-thermal-budget-sim">中文 FAQ</a></sub></td>
+    </tr>
+  </table>
+  <p><strong>30-Second Quickstart:</strong> <code>git clone https://github.com/guma-robots/unitree-joint-torque-thermal-budget-sim.git &amp;&amp; cd unitree-joint-torque-thermal-budget-sim &amp;&amp; PYTHONPATH=src python3 -m unittest discover -s tests</code></p>
+  <p><a href="https://www.lllrobots.com/daq-demo/?utm_source=github&utm_medium=readme_r49&utm_campaign=unitree-joint-torque-thermal-budget-sim"><strong>DAQ Center (No Login)</strong></a> · <a href="https://www.lllrobots.com/motion-demo/?utm_source=github&utm_medium=readme_r49&utm_campaign=unitree-joint-torque-thermal-budget-sim"><strong>Motion Studio Demo</strong></a> · <a href="https://www.lllrobots.com/en/contact.html?utm_source=github&utm_medium=readme_r49&utm_campaign=unitree-joint-torque-thermal-budget-sim"><strong>GUMA Fleet Quote</strong></a> · <a href="https://robotandpet.com/en/guides/brand-unitree.html?utm_source=github&utm_medium=readme_r49&utm_campaign=unitree-joint-torque-thermal-budget-sim"><strong>JiFuBao Unitree 48-Pt Guide</strong></a></p>
+</div>
+<!-- R49_2026_VISUAL_HERO:END -->
+
 # unitree-joint-torque-thermal-budget-sim
 
 Zero-dependency Python 3.10+ CLI that estimates joint torque load ratio, steady-state actuator coil temperature rise, thermal derating window, and single-battery endurance across ambient conditions (`-10 C` Nordic winter to `45 C` Middle East tarmac) for Unitree `G1 EDU`, `Go2 EDU`, `B2`, and `R1`.
